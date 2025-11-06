@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trang Chủ - Hệ Thống Thi Trực Tuyến</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">🧠 Thi Trực Tuyến</div>
+    <nav>
+      <a href="#" class="active">Trang chủ</a>
+      <a href="quiz.html">Làm bài thi</a>
+      <a href="#">Kết quả</a>
+      <a href="#">Liên hệ</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <div class="content">
+      <h1>Kiểm tra kỹ năng lập trình của bạn</h1>
+      <p>Bắt đầu bài thi và chinh phục thử thách ngay hôm nay.</p>
+      <button onclick="window.location.href='quiz.html'">🚀 Bắt đầu thi</button>
+    </div>
+  </main>
+
+  <section class="features">
+    <div class="feature" onclick="toggleDetail('time')">
+      <h3>⏱ Giới hạn thời gian</h3>
+      <p>Thi trong khung thời gian quy định để tăng tính thử thách.</p>
+      <div id="time" class="detail">
+        <p>⏳ Mỗi bài thi có giới hạn 10 phút. Hết thời gian, hệ thống sẽ tự động nộp bài.</p>
+      </div>
+    </div>
+
+    <div class="feature" onclick="toggleDetail('result')">
+      <h3>📊 Kết quả tự động</h3>
+      <p>Xem điểm ngay sau khi hoàn thành bài thi.</p>
+      <div id="result" class="detail">
+        <p>📈 Sau khi nộp bài, hệ thống sẽ chấm điểm và hiển thị kết quả ngay lập tức.</p>
+      </div>
+    </div>
+
+    <div class="feature" onclick="toggleDetail('ui')">
+      <h3>📱 Giao diện đẹp</h3>
+      <p>Hiển thị mượt mà trên điện thoại và máy tính.</p>
+      <div id="ui" class="detail">
+        <p>🎨 Thiết kế hiện đại, dễ nhìn, tối ưu cho cả màn hình nhỏ và lớn.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Hệ Thống Thi Trực Tuyến | Thiết kế bởi Phú
+  </footer>
+
+  <script>
+    function toggleDetail(id) {
+      const el = document.getElementById(id);
+      el.classList.toggle('show');
+    }
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+style!!!!
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #0b111b;
+  color: #eaf2f8;
+}
+
+/* Header */
+.header {
+  background: #111823;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.logo {
+  font-size: 1.3rem;
+  color: #00bcd4;
+  font-weight: bold;
+}
+
+nav a {
+  color: #ccc;
+  text-decoration: none;
+  margin-left: 25px;
+  transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  color: #00e5ff;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background: linear-gradient(145deg, #0d1b2a, #162d3d);
+  box-shadow: inset 0 0 60px rgba(0,255,255,0.1);
+}
+
+.hero h1 {
+  font-size: 2rem;
+  color: #00eaff;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #c9d1d9;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+.hero button {
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  border: none;
+  color: #fff;
+  padding: 14px 40px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+  box-shadow: 0 0 15px rgba(0, 200, 255, 0.5);
+}
+
+.hero button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 250, 255, 0.7);
+}
+
+/* Features */
+.features {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  gap: 20px;
+}
+
+.feature {
+  background: #18232f;
+  padding: 25px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,255,255,0.1);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.feature:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(0,255,255,0.2);
+}
